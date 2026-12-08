@@ -4,15 +4,14 @@
     "VNINDEX": {
       "symbol": "VNINDEX",
       "name": "VN-Index",
-      "value": 1657.8,
-      "change": 4.25,
-      "pct_change": 0.26,
-      "volume": 338670700,
-      "value_vnd": 14036207161500.0,
-      "date": "2026-12-07",
+      "value": 1642.96,
+      "change": -14.84,
+      "pct_change": -0.9,
+      "volume": 493187100,
+      "value_vnd": 20257166945400.0,
+      "date": "2026-12-08",
       "exchange": "HOSE",
       "sparkline": [
-        1714.32,
         1743.07,
         1746.9,
         1734.75,
@@ -30,23 +29,23 @@
         1676.07,
         1669.74,
         1649.74,
-        1653.55,
-        1657.8
+        1659.55,
+        1657.8,
+        1642.96
       ],
-      "state": "UP"
+      "state": "DOWN"
     },
     "VN30INDEX": {
       "symbol": "VN30INDEX",
       "name": "VN30 Index",
-      "value": 1767.29,
-      "change": 0.32,
-      "pct_change": 0.02,
-      "volume": 154502500,
-      "value_vnd": 6826268080625.0,
-      "date": "2026-12-07",
+      "value": 1749.72,
+      "change": -17.57,
+      "pct_change": -0.99,
+      "volume": 202743000,
+      "value_vnd": 8868587049000.0,
+      "date": "2026-12-08",
       "exchange": "HOSE",
       "sparkline": [
-        1830.13,
         1860.93,
         1855.27,
         1839.43,
@@ -65,22 +64,22 @@
         1772.48,
         1753.24,
         1766.97,
-        1767.29
+        1767.29,
+        1749.72
       ],
-      "state": "UP"
+      "state": "DOWN"
     },
     "HNX-INDEX": {
       "symbol": "HNX-INDEX",
       "name": "HNX-Index",
-      "value": 226.51,
-      "change": 0.84,
-      "pct_change": 0.37,
-      "volume": 28275483,
-      "value_vnd": 160116991358.0,
-      "date": "2026-12-07",
+      "value": 223.39,
+      "change": -3.12,
+      "pct_change": -1.38,
+      "volume": 39256512,
+      "value_vnd": 219237805392.0,
+      "date": "2026-12-08",
       "exchange": "HNX",
       "sparkline": [
-        255.24,
         256.26,
         255.73,
         256.62,
@@ -99,22 +98,22 @@
         225.36,
         224.84,
         225.67,
-        226.51
+        226.51,
+        223.39
       ],
-      "state": "UP"
+      "state": "DOWN"
     },
     "UPCOM-INDEX": {
       "symbol": "UPCOM-INDEX",
       "name": "UPCOM-Index",
-      "value": 120.19,
-      "change": -0.24,
-      "pct_change": -0.2,
-      "volume": 12258886,
-      "value_vnd": 36834887708.0,
-      "date": "2026-12-07",
+      "value": 119.45,
+      "change": -0.74,
+      "pct_change": -0.62,
+      "volume": 13026201,
+      "value_vnd": 38899492736.0,
+      "date": "2026-12-08",
       "exchange": "UPCOM",
       "sparkline": [
-        121.45,
         121.41,
         121.57,
         121.25,
@@ -133,7 +132,8 @@
         119.75,
         120.34,
         120.43,
-        120.19
+        120.19,
+        119.45
       ],
       "state": "DOWN"
     }
@@ -144,22 +144,22 @@
       "company_name": "Ngân hàng TMCP Ngoại thương Việt Nam (Vietcombank)",
       "sector": "Banking",
       "exchange": "HOSE",
-      "price": 49650.0,
-      "change": -150.0,
-      "pct_change": -0.3,
-      "high": 50600.0,
-      "low": 49550.0,
-      "volume": 3345600,
-      "ref_price": 49800.0,
-      "ceiling_price": 53250,
-      "floor_price": 46350,
+      "price": 47700.0,
+      "change": -1950.0,
+      "pct_change": -3.93,
+      "high": 49750.0,
+      "low": 47700.0,
+      "volume": 7765600,
+      "ref_price": 49650.0,
+      "ceiling_price": 53100,
+      "floor_price": 46200,
       "state": "DOWN",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "pe": 14.8,
       "pb": 2.8,
       "roe": 21.5,
       "dividend_yield": 2.5,
-      "foreign_net_value_vnd": -7853640000.0,
+      "foreign_net_value_vnd": -60335765000.0,
       "market_cap_vnd": 318000000000000.0
     },
     "TCB": {
@@ -167,22 +167,22 @@
       "company_name": "Ngân hàng TMCP Kỹ thương Việt Nam (Techcombank)",
       "sector": "Banking",
       "exchange": "HOSE",
-      "price": 21100.0,
-      "change": -300.0,
-      "pct_change": -1.4,
-      "high": 21350.0,
-      "low": 21000.0,
-      "volume": 8736400,
-      "ref_price": 21400.0,
-      "ceiling_price": 22850,
-      "floor_price": 19950,
+      "price": 20850.0,
+      "change": -250.0,
+      "pct_change": -1.18,
+      "high": 21200.0,
+      "low": 20850.0,
+      "volume": 6972500,
+      "ref_price": 21100.0,
+      "ceiling_price": 22550,
+      "floor_price": 19650,
       "state": "DOWN",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "pe": 7.2,
       "pb": 1.1,
       "roe": 17.8,
       "dividend_yield": 3.8,
-      "foreign_net_value_vnd": 32164835000.0,
+      "foreign_net_value_vnd": 18925475000.0,
       "market_cap_vnd": 158000000000000.0
     },
     "MBB": {
@@ -191,21 +191,21 @@
       "sector": "Banking",
       "exchange": "HOSE",
       "price": 18450.0,
-      "change": -50.0,
-      "pct_change": -0.27,
-      "high": 18600.0,
+      "change": 0.0,
+      "pct_change": 0.0,
+      "high": 18500.0,
       "low": 18250.0,
-      "volume": 7541500,
-      "ref_price": 18500.0,
-      "ceiling_price": 19750,
-      "floor_price": 17250,
-      "state": "DOWN",
-      "date": "2026-12-07",
+      "volume": 7809900,
+      "ref_price": 18450.0,
+      "ceiling_price": 19700,
+      "floor_price": 17200,
+      "state": "REF",
+      "date": "2026-12-08",
       "pe": 5.9,
       "pb": 1.0,
       "roe": 22.1,
       "dividend_yield": 4.5,
-      "foreign_net_value_vnd": 34374770000.0,
+      "foreign_net_value_vnd": 44666815000.0,
       "market_cap_vnd": 105000000000000.0
     },
     "BID": {
@@ -213,22 +213,22 @@
       "company_name": "Ngân hàng TMCP Đầu tư và Phát triển Việt Nam (BIDV)",
       "sector": "Banking",
       "exchange": "HOSE",
-      "price": 29350.0,
-      "change": -550.0,
-      "pct_change": -1.84,
-      "high": 30150.0,
-      "low": 29350.0,
-      "volume": 5358200,
-      "ref_price": 29900.0,
-      "ceiling_price": 31950,
-      "floor_price": 27850,
-      "state": "DOWN",
-      "date": "2026-12-07",
+      "price": 24500.0,
+      "change": -4850.0,
+      "pct_change": -16.52,
+      "high": 25350.0,
+      "low": 24500.0,
+      "volume": 5475100,
+      "ref_price": 29350.0,
+      "ceiling_price": 31400,
+      "floor_price": 27300,
+      "state": "FLOOR",
+      "date": "2026-12-08",
       "pe": 12.3,
       "pb": 2.1,
       "roe": 18.2,
       "dividend_yield": 2.8,
-      "foreign_net_value_vnd": -6760520000.0,
+      "foreign_net_value_vnd": -43433260000.0,
       "market_cap_vnd": 194000000000000.0
     },
     "CTG": {
@@ -236,22 +236,22 @@
       "company_name": "Ngân hàng TMCP Công thương Việt Nam (VietinBank)",
       "sector": "Banking",
       "exchange": "HOSE",
-      "price": 30150.0,
-      "change": 50.0,
-      "pct_change": 0.17,
+      "price": 29750.0,
+      "change": -400.0,
+      "pct_change": -1.33,
       "high": 30250.0,
-      "low": 29900.0,
-      "volume": 4049400,
-      "ref_price": 30100.0,
-      "ceiling_price": 32200,
-      "floor_price": 28000,
-      "state": "UP",
-      "date": "2026-12-07",
+      "low": 29650.0,
+      "volume": 4268600,
+      "ref_price": 30150.0,
+      "ceiling_price": 32250,
+      "floor_price": 28050,
+      "state": "DOWN",
+      "date": "2026-12-08",
       "pe": 7.8,
       "pb": 1.2,
       "roe": 16.9,
       "dividend_yield": 3.2,
-      "foreign_net_value_vnd": 45238890000.0,
+      "foreign_net_value_vnd": 10857555000.0,
       "market_cap_vnd": 165000000000000.0
     },
     "VHM": {
@@ -259,22 +259,22 @@
       "company_name": "Công ty Cổ phần Vinhomes",
       "sector": "Real Estate",
       "exchange": "HOSE",
-      "price": 52900.0,
-      "change": -2100.0,
-      "pct_change": -3.82,
-      "high": 54700.0,
-      "low": 52600.0,
-      "volume": 12310500,
-      "ref_price": 55000.0,
-      "ceiling_price": 58800,
-      "floor_price": 51200,
+      "price": 52000.0,
+      "change": -900.0,
+      "pct_change": -1.7,
+      "high": 53400.0,
+      "low": 50700.0,
+      "volume": 13865200,
+      "ref_price": 52900.0,
+      "ceiling_price": 56600,
+      "floor_price": 49200,
       "state": "DOWN",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "pe": 8.5,
       "pb": 1.3,
       "roe": 18.4,
       "dividend_yield": 1.8,
-      "foreign_net_value_vnd": 11476190000.0,
+      "foreign_net_value_vnd": -53909400000.0,
       "market_cap_vnd": 270000000000000.0
     },
     "VIC": {
@@ -282,22 +282,22 @@
       "company_name": "Tập đoàn Vingroup - CTCP",
       "sector": "Real Estate",
       "exchange": "HOSE",
-      "price": 237500.0,
-      "change": 1500.0,
-      "pct_change": 0.64,
-      "high": 237700.0,
-      "low": 233000.0,
-      "volume": 1622700,
-      "ref_price": 236000.0,
-      "ceiling_price": 252500,
-      "floor_price": 219500,
+      "price": 238500.0,
+      "change": 1000.0,
+      "pct_change": 0.42,
+      "high": 241100.0,
+      "low": 236000.0,
+      "volume": 1545100,
+      "ref_price": 237500.0,
+      "ceiling_price": 254100,
+      "floor_price": 220900,
       "state": "UP",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "pe": 18.2,
       "pb": 1.6,
       "roe": 7.5,
       "dividend_yield": 0.0,
-      "foreign_net_value_vnd": 13089780000.0,
+      "foreign_net_value_vnd": -78010300000.0,
       "market_cap_vnd": 92000000000000.0
     },
     "NVL": {
@@ -305,22 +305,22 @@
       "company_name": "Công ty Cổ phần Tập đoàn Đầu tư Địa ốc No Va (Novaland)",
       "sector": "Real Estate",
       "exchange": "HOSE",
-      "price": 9980.0,
-      "change": -170.0,
-      "pct_change": -1.67,
-      "high": 10100.0,
-      "low": 9800.0,
-      "volume": 11181600,
-      "ref_price": 10150.0,
-      "ceiling_price": 10850,
-      "floor_price": 9450,
+      "price": 9900.0,
+      "change": -80.0,
+      "pct_change": -0.8,
+      "high": 10000.0,
+      "low": 9760.0,
+      "volume": 12311000,
+      "ref_price": 9980.0,
+      "ceiling_price": 10670,
+      "floor_price": 9290,
       "state": "DOWN",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "pe": 28.5,
       "pb": 0.9,
       "roe": 3.1,
       "dividend_yield": 0.0,
-      "foreign_net_value_vnd": -4895979000.0,
+      "foreign_net_value_vnd": -16573156000.0,
       "market_cap_vnd": 20000000000000.0
     },
     "KDH": {
@@ -328,22 +328,22 @@
       "company_name": "Công ty Cổ phần Đầu tư và Kinh doanh Nhà Khang Điền",
       "sector": "Real Estate",
       "exchange": "HOSE",
-      "price": 13650.0,
-      "change": -350.0,
-      "pct_change": -2.5,
-      "high": 13950.0,
-      "low": 13650.0,
-      "volume": 4231900,
-      "ref_price": 14000.0,
-      "ceiling_price": 14950,
-      "floor_price": 13050,
+      "price": 12950.0,
+      "change": -700.0,
+      "pct_change": -5.13,
+      "high": 13700.0,
+      "low": 12950.0,
+      "volume": 9049200,
+      "ref_price": 13650.0,
+      "ceiling_price": 14600,
+      "floor_price": 12700,
       "state": "DOWN",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "pe": 16.4,
       "pb": 1.4,
       "roe": 9.2,
       "dividend_yield": 2.1,
-      "foreign_net_value_vnd": -3504100000.0,
+      "foreign_net_value_vnd": -6658630000.0,
       "market_cap_vnd": 11000000000000.0
     },
     "FPT": {
@@ -351,22 +351,22 @@
       "company_name": "Công ty Cổ phần FPT",
       "sector": "Technology",
       "exchange": "HOSE",
-      "price": 47250.0,
-      "change": 450.0,
-      "pct_change": 0.96,
-      "high": 47700.0,
-      "low": 46550.0,
-      "volume": 11991700,
-      "ref_price": 46800.0,
-      "ceiling_price": 50050,
-      "floor_price": 43550,
+      "price": 47850.0,
+      "change": 600.0,
+      "pct_change": 1.27,
+      "high": 49300.0,
+      "low": 47250.0,
+      "volume": 22206300,
+      "ref_price": 47250.0,
+      "ceiling_price": 50550,
+      "floor_price": 43950,
       "state": "UP",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "pe": 18.5,
       "pb": 3.4,
       "roe": 26.8,
       "dividend_yield": 3.5,
-      "foreign_net_value_vnd": 70258770000.0,
+      "foreign_net_value_vnd": 223314025000.0,
       "market_cap_vnd": 77000000000000.0
     },
     "MWG": {
@@ -374,22 +374,22 @@
       "company_name": "Công ty Cổ phần Đầu tư Thế Giới Di Động",
       "sector": "Retail / Consumer",
       "exchange": "HOSE",
-      "price": 68700.0,
-      "change": -400.0,
-      "pct_change": -0.58,
-      "high": 69400.0,
-      "low": 68500.0,
-      "volume": 1947800,
-      "ref_price": 69100.0,
-      "ceiling_price": 73900,
-      "floor_price": 64300,
-      "state": "DOWN",
-      "date": "2026-12-07",
+      "price": 69100.0,
+      "change": 400.0,
+      "pct_change": 0.58,
+      "high": 70000.0,
+      "low": 68300.0,
+      "volume": 3202100,
+      "ref_price": 68700.0,
+      "ceiling_price": 73500,
+      "floor_price": 63900,
+      "state": "UP",
+      "date": "2026-12-08",
       "pe": 15.2,
       "pb": 2.2,
       "roe": 15.6,
       "dividend_yield": 2.2,
-      "foreign_net_value_vnd": -1018530000.0,
+      "foreign_net_value_vnd": -124980000.0,
       "market_cap_vnd": 110000000000000.0
     },
     "MSN": {
@@ -397,22 +397,22 @@
       "company_name": "Công ty Cổ phần Tập đoàn Masan",
       "sector": "Retail / Consumer",
       "exchange": "HOSE",
-      "price": 67400.0,
-      "change": -200.0,
-      "pct_change": -0.3,
-      "high": 67600.0,
-      "low": 67000.0,
-      "volume": 1621200,
-      "ref_price": 67600.0,
-      "ceiling_price": 72300,
-      "floor_price": 62900,
+      "price": 67000.0,
+      "change": -400.0,
+      "pct_change": -0.59,
+      "high": 67700.0,
+      "low": 66600.0,
+      "volume": 3003200,
+      "ref_price": 67400.0,
+      "ceiling_price": 72100,
+      "floor_price": 62700,
       "state": "DOWN",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "pe": 24.1,
       "pb": 2.5,
       "roe": 11.2,
       "dividend_yield": 1.5,
-      "foreign_net_value_vnd": 11043290000.0,
+      "foreign_net_value_vnd": -855420000.0,
       "market_cap_vnd": 103000000000000.0
     },
     "VNM": {
@@ -420,22 +420,22 @@
       "company_name": "Công ty Cổ phần Sữa Việt Nam (Vinamilk)",
       "sector": "Retail / Consumer",
       "exchange": "HOSE",
-      "price": 55300.0,
-      "change": 800.0,
-      "pct_change": 1.47,
-      "high": 55300.0,
-      "low": 54200.0,
-      "volume": 2186500,
-      "ref_price": 54500.0,
-      "ceiling_price": 58300,
-      "floor_price": 50700,
-      "state": "UP",
-      "date": "2026-12-07",
+      "price": 54900.0,
+      "change": -400.0,
+      "pct_change": -0.72,
+      "high": 55400.0,
+      "low": 54600.0,
+      "volume": 1902600,
+      "ref_price": 55300.0,
+      "ceiling_price": 59100,
+      "floor_price": 51500,
+      "state": "DOWN",
+      "date": "2026-12-08",
       "pe": 14.1,
       "pb": 3.5,
       "roe": 27.5,
       "dividend_yield": 6.8,
-      "foreign_net_value_vnd": 37928220000.0,
+      "foreign_net_value_vnd": 2284130000.0,
       "market_cap_vnd": 120000000000000.0
     },
     "HPG": {
@@ -443,22 +443,22 @@
       "company_name": "Công ty Cổ phần Tập đoàn Hòa Phát",
       "sector": "Materials",
       "exchange": "HOSE",
-      "price": 20100.0,
-      "change": 100.0,
-      "pct_change": 0.5,
+      "price": 19700.0,
+      "change": -400.0,
+      "pct_change": -1.99,
       "high": 20150.0,
-      "low": 19900.0,
-      "volume": 11587900,
-      "ref_price": 20000.0,
-      "ceiling_price": 21400,
-      "floor_price": 18600,
-      "state": "UP",
-      "date": "2026-12-07",
+      "low": 19700.0,
+      "volume": 17198100,
+      "ref_price": 20100.0,
+      "ceiling_price": 21500,
+      "floor_price": 18700,
+      "state": "DOWN",
+      "date": "2026-12-08",
       "pe": 10.8,
       "pb": 1.4,
       "roe": 14.2,
       "dividend_yield": 4.2,
-      "foreign_net_value_vnd": 76521365000.0,
+      "foreign_net_value_vnd": -21367990000.0,
       "market_cap_vnd": 123000000000000.0
     },
     "SSI": {
@@ -466,22 +466,22 @@
       "company_name": "Công ty Cổ phần Chứng khoán SSI",
       "sector": "Securities",
       "exchange": "HOSE",
-      "price": 18600.0,
-      "change": -200.0,
-      "pct_change": -1.06,
-      "high": 18850.0,
-      "low": 18600.0,
-      "volume": 11406600,
-      "ref_price": 18800.0,
-      "ceiling_price": 20100,
-      "floor_price": 17500,
+      "price": 18050.0,
+      "change": -550.0,
+      "pct_change": -2.96,
+      "high": 18750.0,
+      "low": 18050.0,
+      "volume": 24490600,
+      "ref_price": 18600.0,
+      "ceiling_price": 19900,
+      "floor_price": 17300,
       "state": "DOWN",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "pe": 11.5,
       "pb": 1.5,
       "roe": 14.8,
       "dividend_yield": 3.8,
-      "foreign_net_value_vnd": -9485875000.0,
+      "foreign_net_value_vnd": -51907795000.0,
       "market_cap_vnd": 39000000000000.0
     },
     "VND": {
@@ -489,22 +489,22 @@
       "company_name": "Công ty Cổ phần Chứng khoán VNDIRECT",
       "sector": "Securities",
       "exchange": "HOSE",
-      "price": 13400.0,
-      "change": -100.0,
-      "pct_change": -0.74,
-      "high": 13600.0,
-      "low": 13350.0,
-      "volume": 4234300,
-      "ref_price": 13500.0,
-      "ceiling_price": 14400,
-      "floor_price": 12600,
+      "price": 12950.0,
+      "change": -450.0,
+      "pct_change": -3.36,
+      "high": 13450.0,
+      "low": 12750.0,
+      "volume": 12747100,
+      "ref_price": 13400.0,
+      "ceiling_price": 14300,
+      "floor_price": 12500,
       "state": "DOWN",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "pe": 9.8,
       "pb": 1.1,
       "roe": 12.5,
       "dividend_yield": 3.0,
-      "foreign_net_value_vnd": -1079440000.0,
+      "foreign_net_value_vnd": -14430110000.0,
       "market_cap_vnd": 21000000000000.0
     },
     "GAS": {
@@ -512,22 +512,22 @@
       "company_name": "Tổng Công ty Khí Việt Nam - CTCP (PV GAS)",
       "sector": "Energy / Utilities",
       "exchange": "HOSE",
-      "price": 71500.0,
-      "change": -500.0,
-      "pct_change": -0.69,
-      "high": 72600.0,
-      "low": 71400.0,
-      "volume": 370700,
-      "ref_price": 72000.0,
-      "ceiling_price": 77000,
-      "floor_price": 67000,
-      "state": "DOWN",
-      "date": "2026-12-07",
+      "price": 72900.0,
+      "change": 1400.0,
+      "pct_change": 1.96,
+      "high": 73400.0,
+      "low": 71100.0,
+      "volume": 786400,
+      "ref_price": 71500.0,
+      "ceiling_price": 76500,
+      "floor_price": 66500,
+      "state": "UP",
+      "date": "2026-12-08",
       "pe": 13.9,
       "pb": 2.7,
       "roe": 19.8,
       "dividend_yield": 5.2,
-      "foreign_net_value_vnd": 1542870000.0,
+      "foreign_net_value_vnd": 28065600000.0,
       "market_cap_vnd": 137000000000000.0
     },
     "POW": {
@@ -535,22 +535,22 @@
       "company_name": "Tổng Công ty Điện lực Dầu khí Việt Nam (PV Power)",
       "sector": "Energy / Utilities",
       "exchange": "HOSE",
-      "price": 13000.0,
-      "change": 50.0,
-      "pct_change": 0.39,
-      "high": 13100.0,
-      "low": 12850.0,
-      "volume": 2904700,
-      "ref_price": 12950.0,
-      "ceiling_price": 13850,
-      "floor_price": 12050,
-      "state": "UP",
-      "date": "2026-12-07",
+      "price": 12900.0,
+      "change": -100.0,
+      "pct_change": -0.77,
+      "high": 13000.0,
+      "low": 12700.0,
+      "volume": 3902200,
+      "ref_price": 13000.0,
+      "ceiling_price": 13900,
+      "floor_price": 12100,
+      "state": "DOWN",
+      "date": "2026-12-08",
       "pe": 14.5,
       "pb": 0.9,
       "roe": 6.8,
       "dividend_yield": 3.5,
-      "foreign_net_value_vnd": -3914370000.0,
+      "foreign_net_value_vnd": -4753230000.0,
       "market_cap_vnd": 29000000000000.0
     },
     "GVR": {
@@ -558,17 +558,17 @@
       "company_name": "Tập đoàn Công nghiệp Cao su Việt Nam - CTCP",
       "sector": "Energy / Utilities",
       "exchange": "HOSE",
-      "price": 28800.0,
-      "change": 450.0,
-      "pct_change": 1.59,
-      "high": 28850.0,
-      "low": 28350.0,
-      "volume": 1173600,
-      "ref_price": 28350.0,
-      "ceiling_price": 30300,
-      "floor_price": 26400,
+      "price": 29200.0,
+      "change": 400.0,
+      "pct_change": 1.39,
+      "high": 29700.0,
+      "low": 28800.0,
+      "volume": 2202700,
+      "ref_price": 28800.0,
+      "ceiling_price": 30800,
+      "floor_price": 26800,
       "state": "UP",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "pe": 17.6,
       "pb": 1.8,
       "roe": 10.5,
@@ -581,35 +581,27 @@
       "company_name": "Công ty Cổ phần Cơ Điện Lạnh (REE Corporation)",
       "sector": "Energy / Utilities",
       "exchange": "HOSE",
-      "price": 44050.0,
-      "change": 150.0,
-      "pct_change": 0.34,
-      "high": 44300.0,
-      "low": 43950.0,
-      "volume": 378100,
-      "ref_price": 43900.0,
-      "ceiling_price": 46950,
-      "floor_price": 40850,
-      "state": "UP",
-      "date": "2026-12-07",
+      "price": 43300.0,
+      "change": -750.0,
+      "pct_change": -1.7,
+      "high": 44450.0,
+      "low": 43300.0,
+      "volume": 635600,
+      "ref_price": 44050.0,
+      "ceiling_price": 47100,
+      "floor_price": 41000,
+      "state": "DOWN",
+      "date": "2026-12-08",
       "pe": 11.2,
       "pb": 1.5,
       "roe": 14.0,
       "dividend_yield": 4.0,
-      "foreign_net_value_vnd": -114530000.0,
+      "foreign_net_value_vnd": -50000.0,
       "market_cap_vnd": 27000000000000.0
     }
   },
   "history": {
     "VNINDEX": [
-      {
-        "time": "2026-07-29",
-        "open": 1682.72,
-        "high": 1705.31,
-        "low": 1675.19,
-        "close": 1704.68,
-        "volume": 516808700
-      },
       {
         "time": "2026-07-30",
         "open": 1703.94,
@@ -1261,7 +1253,7 @@
       {
         "time": "2026-11-26",
         "open": 1670.75,
-        "high": 1677.93,
+        "high": 1687.45,
         "low": 1629.68,
         "close": 1629.68,
         "volume": 806590700
@@ -1270,7 +1262,7 @@
         "time": "2026-11-27",
         "open": 1639.29,
         "high": 1662.83,
-        "low": 1639.23,
+        "low": 1629.68,
         "close": 1653.9,
         "volume": 537838800
       },
@@ -1301,7 +1293,7 @@
       {
         "time": "2026-12-03",
         "open": 1660.89,
-        "high": 1661.18,
+        "high": 1669.74,
         "low": 1634.41,
         "close": 1649.74,
         "volume": 510772300
@@ -1311,27 +1303,27 @@
         "open": 1653.58,
         "high": 1661.84,
         "low": 1644.07,
-        "close": 1653.55,
+        "close": 1659.55,
         "volume": 505428600
       },
       {
         "time": "2026-12-07",
         "open": 1652.58,
-        "high": 1657.83,
+        "high": 1659.55,
         "low": 1646.67,
         "close": 1657.8,
-        "volume": 338670700
+        "volume": 400455800
+      },
+      {
+        "time": "2026-12-08",
+        "open": 1654.83,
+        "high": 1665.49,
+        "low": 1640.67,
+        "close": 1642.96,
+        "volume": 493187100
       }
     ],
     "VN30INDEX": [
-      {
-        "time": "2026-07-29",
-        "open": 1822.94,
-        "high": 1850.93,
-        "low": 1814.19,
-        "close": 1849.12,
-        "volume": 238765200
-      },
       {
         "time": "2026-07-30",
         "open": 1848.98,
@@ -1982,8 +1974,8 @@
       },
       {
         "time": "2026-11-26",
-        "open": 1762.58,
-        "high": 1773.67,
+        "open": 1762.57,
+        "high": 1778.58,
         "low": 1728.88,
         "close": 1728.88,
         "volume": 243313800
@@ -1992,7 +1984,7 @@
         "time": "2026-11-27",
         "open": 1734.75,
         "high": 1759.73,
-        "low": 1734.75,
+        "low": 1728.88,
         "close": 1753.53,
         "volume": 173038000
       },
@@ -2023,14 +2015,14 @@
       {
         "time": "2026-12-03",
         "open": 1765.93,
-        "high": 1767.78,
+        "high": 1772.48,
         "low": 1744.19,
         "close": 1753.24,
         "volume": 193225600
       },
       {
         "time": "2026-12-04",
-        "open": 1756.97,
+        "open": 1756.42,
         "high": 1770.77,
         "low": 1747.73,
         "close": 1766.97,
@@ -2043,17 +2035,17 @@
         "low": 1752.92,
         "close": 1767.29,
         "volume": 154502500
+      },
+      {
+        "time": "2026-12-08",
+        "open": 1763.34,
+        "high": 1772.91,
+        "low": 1747.7,
+        "close": 1749.72,
+        "volume": 202743000
       }
     ],
     "HNX-INDEX": [
-      {
-        "time": "2026-07-29",
-        "open": 269.86,
-        "high": 272.81,
-        "low": 269.86,
-        "close": 271.68,
-        "volume": 29278608
-      },
       {
         "time": "2026-07-30",
         "open": 271.66,
@@ -2764,18 +2756,18 @@
         "high": 228.84,
         "low": 224.16,
         "close": 226.51,
-        "volume": 28275483
+        "volume": 26275549
+      },
+      {
+        "time": "2026-12-08",
+        "open": 226.56,
+        "high": 229.08,
+        "low": 222.56,
+        "close": 223.39,
+        "volume": 39256512
       }
     ],
     "UPCOM-INDEX": [
-      {
-        "time": "2026-07-29",
-        "open": 125.89,
-        "high": 126.27,
-        "low": 124.78,
-        "close": 126.14,
-        "volume": 16710880
-      },
       {
         "time": "2026-07-30",
         "open": 126.13,
@@ -3486,18 +3478,18 @@
         "high": 120.58,
         "low": 119.63,
         "close": 120.19,
-        "volume": 12258886
+        "volume": 12752934
+      },
+      {
+        "time": "2026-12-08",
+        "open": 120.35,
+        "high": 120.37,
+        "low": 118.82,
+        "close": 119.45,
+        "volume": 13026201
       }
     ],
     "VCB": [
-      {
-        "time": "2026-07-29",
-        "open": 54200.0,
-        "high": 54700.0,
-        "low": 54000.0,
-        "close": 54600.0,
-        "volume": 2072300
-      },
       {
         "time": "2026-07-30",
         "open": 55000.0,
@@ -4209,17 +4201,17 @@
         "low": 49550.0,
         "close": 49650.0,
         "volume": 3345600
+      },
+      {
+        "time": "2026-12-08",
+        "open": 49600.0,
+        "high": 49750.0,
+        "low": 47700.0,
+        "close": 47700.0,
+        "volume": 7765600
       }
     ],
     "TCB": [
-      {
-        "time": "2026-07-29",
-        "open": 28150.0,
-        "high": 28550.0,
-        "low": 28150.0,
-        "close": 28400.0,
-        "volume": 8541800
-      },
       {
         "time": "2026-07-30",
         "open": 28600.0,
@@ -4931,17 +4923,17 @@
         "low": 21000.0,
         "close": 21100.0,
         "volume": 8736400
+      },
+      {
+        "time": "2026-12-08",
+        "open": 21000.0,
+        "high": 21200.0,
+        "low": 20850.0,
+        "close": 20850.0,
+        "volume": 6972500
       }
     ],
     "MBB": [
-      {
-        "time": "2026-07-29",
-        "open": 22200.0,
-        "high": 22200.0,
-        "low": 21950.0,
-        "close": 22100.0,
-        "volume": 8827700
-      },
       {
         "time": "2026-07-30",
         "open": 22050.0,
@@ -5653,17 +5645,17 @@
         "low": 18250.0,
         "close": 18450.0,
         "volume": 7541500
+      },
+      {
+        "time": "2026-12-08",
+        "open": 18450.0,
+        "high": 18500.0,
+        "low": 18250.0,
+        "close": 18450.0,
+        "volume": 7809900
       }
     ],
     "BID": [
-      {
-        "time": "2026-07-29",
-        "open": 35350.0,
-        "high": 35750.0,
-        "low": 35150.0,
-        "close": 35450.0,
-        "volume": 2228900
-      },
       {
         "time": "2026-07-30",
         "open": 35600.0,
@@ -6375,17 +6367,17 @@
         "low": 29350.0,
         "close": 29350.0,
         "volume": 5358200
+      },
+      {
+        "time": "2026-12-08",
+        "open": 25250.0,
+        "high": 25350.0,
+        "low": 24500.0,
+        "close": 24500.0,
+        "volume": 5475100
       }
     ],
     "CTG": [
-      {
-        "time": "2026-07-29",
-        "open": 29250.0,
-        "high": 29500.0,
-        "low": 29100.0,
-        "close": 29350.0,
-        "volume": 9178500
-      },
       {
         "time": "2026-07-30",
         "open": 29450.0,
@@ -7097,17 +7089,17 @@
         "low": 29900.0,
         "close": 30150.0,
         "volume": 4049400
+      },
+      {
+        "time": "2026-12-08",
+        "open": 30150.0,
+        "high": 30250.0,
+        "low": 29650.0,
+        "close": 29750.0,
+        "volume": 4268600
       }
     ],
     "VHM": [
-      {
-        "time": "2026-07-29",
-        "open": 132500.0,
-        "high": 141100.0,
-        "low": 131900.0,
-        "close": 140000.0,
-        "volume": 6570600
-      },
       {
         "time": "2026-07-30",
         "open": 142400.0,
@@ -7819,17 +7811,17 @@
         "low": 52600.0,
         "close": 52900.0,
         "volume": 12310500
+      },
+      {
+        "time": "2026-12-08",
+        "open": 52300.0,
+        "high": 53400.0,
+        "low": 50700.0,
+        "close": 52000.0,
+        "volume": 13865200
       }
     ],
     "VIC": [
-      {
-        "time": "2026-07-29",
-        "open": 214100.0,
-        "high": 222500.0,
-        "low": 210400.0,
-        "close": 219400.0,
-        "volume": 4951600
-      },
       {
         "time": "2026-07-30",
         "open": 216500.0,
@@ -8541,17 +8533,17 @@
         "low": 233000.0,
         "close": 237500.0,
         "volume": 1622700
+      },
+      {
+        "time": "2026-12-08",
+        "open": 237500.0,
+        "high": 241100.0,
+        "low": 236000.0,
+        "close": 238500.0,
+        "volume": 1545100
       }
     ],
     "NVL": [
-      {
-        "time": "2026-07-29",
-        "open": 13000.0,
-        "high": 13000.0,
-        "low": 12300.0,
-        "close": 12850.0,
-        "volume": 12770400
-      },
       {
         "time": "2026-07-30",
         "open": 12750.0,
@@ -9263,17 +9255,17 @@
         "low": 9800.0,
         "close": 9980.0,
         "volume": 11181600
+      },
+      {
+        "time": "2026-12-08",
+        "open": 10000.0,
+        "high": 10000.0,
+        "low": 9760.0,
+        "close": 9900.0,
+        "volume": 12311000
       }
     ],
     "KDH": [
-      {
-        "time": "2026-07-29",
-        "open": 17000.0,
-        "high": 17100.0,
-        "low": 16750.0,
-        "close": 16950.0,
-        "volume": 2780800
-      },
       {
         "time": "2026-07-30",
         "open": 17050.0,
@@ -9985,17 +9977,17 @@
         "low": 13650.0,
         "close": 13650.0,
         "volume": 4231900
+      },
+      {
+        "time": "2026-12-08",
+        "open": 13650.0,
+        "high": 13700.0,
+        "low": 12950.0,
+        "close": 12950.0,
+        "volume": 9049200
       }
     ],
     "FPT": [
-      {
-        "time": "2026-07-29",
-        "open": 63000.0,
-        "high": 65300.0,
-        "low": 62500.0,
-        "close": 65100.0,
-        "volume": 6114000
-      },
       {
         "time": "2026-07-30",
         "open": 65200.0,
@@ -10707,17 +10699,17 @@
         "low": 46550.0,
         "close": 47250.0,
         "volume": 11991700
+      },
+      {
+        "time": "2026-12-08",
+        "open": 47300.0,
+        "high": 49300.0,
+        "low": 47250.0,
+        "close": 47850.0,
+        "volume": 22206300
       }
     ],
     "MWG": [
-      {
-        "time": "2026-07-29",
-        "open": 65000.0,
-        "high": 67800.0,
-        "low": 64600.0,
-        "close": 66500.0,
-        "volume": 4613000
-      },
       {
         "time": "2026-07-30",
         "open": 66500.0,
@@ -11429,17 +11421,17 @@
         "low": 68500.0,
         "close": 68700.0,
         "volume": 1947800
+      },
+      {
+        "time": "2026-12-08",
+        "open": 68800.0,
+        "high": 70000.0,
+        "low": 68300.0,
+        "close": 69100.0,
+        "volume": 3202100
       }
     ],
     "MSN": [
-      {
-        "time": "2026-07-29",
-        "open": 65800.0,
-        "high": 66600.0,
-        "low": 65100.0,
-        "close": 66300.0,
-        "volume": 3692600
-      },
       {
         "time": "2026-07-30",
         "open": 66000.0,
@@ -12151,17 +12143,17 @@
         "low": 67000.0,
         "close": 67400.0,
         "volume": 1621200
+      },
+      {
+        "time": "2026-12-08",
+        "open": 67000.0,
+        "high": 67700.0,
+        "low": 66600.0,
+        "close": 67000.0,
+        "volume": 3003200
       }
     ],
     "VNM": [
-      {
-        "time": "2026-07-29",
-        "open": 59900.0,
-        "high": 61000.0,
-        "low": 59400.0,
-        "close": 60000.0,
-        "volume": 6199800
-      },
       {
         "time": "2026-07-30",
         "open": 60300.0,
@@ -12873,17 +12865,17 @@
         "low": 54200.0,
         "close": 55300.0,
         "volume": 2186500
+      },
+      {
+        "time": "2026-12-08",
+        "open": 55300.0,
+        "high": 55400.0,
+        "low": 54600.0,
+        "close": 54900.0,
+        "volume": 1902600
       }
     ],
     "HPG": [
-      {
-        "time": "2026-07-29",
-        "open": 21050.0,
-        "high": 21650.0,
-        "low": 20900.0,
-        "close": 21650.0,
-        "volume": 36250000
-      },
       {
         "time": "2026-07-30",
         "open": 21650.0,
@@ -13595,17 +13587,17 @@
         "low": 19900.0,
         "close": 20100.0,
         "volume": 11587900
+      },
+      {
+        "time": "2026-12-08",
+        "open": 20000.0,
+        "high": 20150.0,
+        "low": 19700.0,
+        "close": 19700.0,
+        "volume": 17198100
       }
     ],
     "SSI": [
-      {
-        "time": "2026-07-29",
-        "open": 23300.0,
-        "high": 23550.0,
-        "low": 23000.0,
-        "close": 23250.0,
-        "volume": 18807400
-      },
       {
         "time": "2026-07-30",
         "open": 23350.0,
@@ -14317,17 +14309,17 @@
         "low": 18600.0,
         "close": 18600.0,
         "volume": 11406600
+      },
+      {
+        "time": "2026-12-08",
+        "open": 18550.0,
+        "high": 18750.0,
+        "low": 18050.0,
+        "close": 18050.0,
+        "volume": 24490600
       }
     ],
     "VND": [
-      {
-        "time": "2026-07-29",
-        "open": 16500.0,
-        "high": 16550.0,
-        "low": 16200.0,
-        "close": 16400.0,
-        "volume": 6460100
-      },
       {
         "time": "2026-07-30",
         "open": 16400.0,
@@ -15039,17 +15031,17 @@
         "low": 13350.0,
         "close": 13400.0,
         "volume": 4234300
+      },
+      {
+        "time": "2026-12-08",
+        "open": 13350.0,
+        "high": 13450.0,
+        "low": 12750.0,
+        "close": 12950.0,
+        "volume": 12747100
       }
     ],
     "GAS": [
-      {
-        "time": "2026-07-29",
-        "open": 66900.0,
-        "high": 68500.0,
-        "low": 66900.0,
-        "close": 67900.0,
-        "volume": 993000
-      },
       {
         "time": "2026-07-30",
         "open": 69000.0,
@@ -15761,17 +15753,17 @@
         "low": 71400.0,
         "close": 71500.0,
         "volume": 370700
+      },
+      {
+        "time": "2026-12-08",
+        "open": 71100.0,
+        "high": 73400.0,
+        "low": 71100.0,
+        "close": 72900.0,
+        "volume": 786400
       }
     ],
     "POW": [
-      {
-        "time": "2026-07-29",
-        "open": 13350.0,
-        "high": 13350.0,
-        "low": 13050.0,
-        "close": 13350.0,
-        "volume": 5026300
-      },
       {
         "time": "2026-07-30",
         "open": 13350.0,
@@ -16483,17 +16475,17 @@
         "low": 12850.0,
         "close": 13000.0,
         "volume": 2904700
+      },
+      {
+        "time": "2026-12-08",
+        "open": 13000.0,
+        "high": 13000.0,
+        "low": 12700.0,
+        "close": 12900.0,
+        "volume": 3902200
       }
     ],
     "GVR": [
-      {
-        "time": "2026-07-29",
-        "open": 26500.0,
-        "high": 26750.0,
-        "low": 26300.0,
-        "close": 26750.0,
-        "volume": 1239700
-      },
       {
         "time": "2026-07-30",
         "open": 26750.0,
@@ -17205,17 +17197,17 @@
         "low": 28350.0,
         "close": 28800.0,
         "volume": 1173600
+      },
+      {
+        "time": "2026-12-08",
+        "open": 28850.0,
+        "high": 29700.0,
+        "low": 28800.0,
+        "close": 29200.0,
+        "volume": 2202700
       }
     ],
     "REE": [
-      {
-        "time": "2026-07-29",
-        "open": 44900.0,
-        "high": 44900.0,
-        "low": 44350.0,
-        "close": 44500.0,
-        "volume": 340700
-      },
       {
         "time": "2026-07-30",
         "open": 44700.0,
@@ -17927,169 +17919,177 @@
         "low": 43950.0,
         "close": 44050.0,
         "volume": 378100
+      },
+      {
+        "time": "2026-12-08",
+        "open": 44200.0,
+        "high": 44450.0,
+        "low": 43300.0,
+        "close": 43300.0,
+        "volume": 635600
       }
     ]
   },
   "foreign_trades": {
     "VCB": {
       "symbol": "VCB",
-      "net_volume": -156000,
-      "net_value_vnd": -7853640000.0,
-      "room_left": 868590919,
+      "net_volume": -1231600,
+      "net_value_vnd": -60335765000.0,
+      "room_left": 868977929,
       "foreign_ratio": 19.6,
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     "TCB": {
       "symbol": "TCB",
-      "net_volume": 1516500,
-      "net_value_vnd": 32164835000.0,
-      "room_left": 176123557,
-      "foreign_ratio": 31.32,
-      "date": "2026-12-07"
+      "net_volume": 900100,
+      "net_value_vnd": 18925475000.0,
+      "room_left": 174606887,
+      "foreign_ratio": 31.34,
+      "date": "2026-12-08"
     },
     "MBB": {
       "symbol": "MBB",
-      "net_volume": 1866500,
-      "net_value_vnd": 34374770000.0,
-      "room_left": 132691198,
-      "foreign_ratio": 23.82,
-      "date": "2026-12-07"
+      "net_volume": 2424900,
+      "net_value_vnd": 44666815000.0,
+      "room_left": 131425605,
+      "foreign_ratio": 23.84,
+      "date": "2026-12-08"
     },
     "BID": {
       "symbol": "BID",
-      "net_volume": -225400,
-      "net_value_vnd": -6760520000.0,
+      "net_volume": -1742200,
+      "net_value_vnd": -43433260000.0,
       "room_left": 997154308,
       "foreign_ratio": 17.18,
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     "CTG": {
       "symbol": "CTG",
-      "net_volume": 1502500,
-      "net_value_vnd": 45238890000.0,
-      "room_left": 424376783,
-      "foreign_ratio": 24.54,
-      "date": "2026-12-07"
+      "net_volume": 359300,
+      "net_value_vnd": 10857555000.0,
+      "room_left": 422874283,
+      "foreign_ratio": 24.56,
+      "date": "2026-12-08"
     },
     "VHM": {
       "symbol": "VHM",
-      "net_volume": 226700,
-      "net_value_vnd": 11476190000.0,
-      "room_left": 3588833674,
-      "foreign_ratio": 6.31,
-      "date": "2026-12-07"
+      "net_volume": -1053100,
+      "net_value_vnd": -53909400000.0,
+      "room_left": 3595486966,
+      "foreign_ratio": 6.23,
+      "date": "2026-12-08"
     },
     "VIC": {
       "symbol": "VIC",
-      "net_volume": 55100,
-      "net_value_vnd": 13089780000.0,
-      "room_left": 3511337221,
-      "foreign_ratio": 2.78,
-      "date": "2026-12-07"
+      "net_volume": -327700,
+      "net_value_vnd": -78010300000.0,
+      "room_left": 3513032573,
+      "foreign_ratio": 2.76,
+      "date": "2026-12-08"
     },
     "NVL": {
       "symbol": "NVL",
-      "net_volume": -490700,
-      "net_value_vnd": -4895979000.0,
-      "room_left": 1091189115,
-      "foreign_ratio": 3.61,
-      "date": "2026-12-07"
+      "net_volume": -1683100,
+      "net_value_vnd": -16573156000.0,
+      "room_left": 1093091715,
+      "foreign_ratio": 3.53,
+      "date": "2026-12-08"
     },
     "KDH": {
       "symbol": "KDH",
-      "net_volume": -255100,
-      "net_value_vnd": -3504100000.0,
-      "room_left": 320738604,
-      "foreign_ratio": 24.24,
-      "date": "2026-12-07"
+      "net_volume": -488500,
+      "net_value_vnd": -6658630000.0,
+      "room_left": 321176204,
+      "foreign_ratio": 24.21,
+      "date": "2026-12-08"
     },
     "FPT": {
       "symbol": "FPT",
-      "net_volume": 1487800,
-      "net_value_vnd": 70258770000.0,
-      "room_left": 452356634,
-      "foreign_ratio": 25.01,
-      "date": "2026-12-07"
+      "net_volume": 4639600,
+      "net_value_vnd": 223314025000.0,
+      "room_left": 450868689,
+      "foreign_ratio": 25.09,
+      "date": "2026-12-08"
     },
     "MWG": {
       "symbol": "MWG",
-      "net_volume": -14800,
-      "net_value_vnd": -1018530000.0,
+      "net_volume": -1800,
+      "net_value_vnd": -124980000.0,
       "room_left": 2000,
       "foreign_ratio": 49.0,
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     "MSN": {
       "symbol": "MSN",
-      "net_volume": 164100,
-      "net_value_vnd": 11043290000.0,
-      "room_left": 1147378584,
-      "foreign_ratio": 26.54,
-      "date": "2026-12-07"
+      "net_volume": -12800,
+      "net_value_vnd": -855420000.0,
+      "room_left": 1147833152,
+      "foreign_ratio": 26.51,
+      "date": "2026-12-08"
     },
     "VNM": {
       "symbol": "VNM",
-      "net_volume": 688300,
-      "net_value_vnd": 37928220000.0,
-      "room_left": 1047146653,
-      "foreign_ratio": 49.9,
-      "date": "2026-12-07"
+      "net_volume": 41500,
+      "net_value_vnd": 2284130000.0,
+      "room_left": 1046658380,
+      "foreign_ratio": 49.92,
+      "date": "2026-12-08"
     },
     "HPG": {
       "symbol": "HPG",
-      "net_volume": 3820200,
-      "net_value_vnd": 76521365000.0,
-      "room_left": 2291261867,
-      "foreign_ratio": 21.86,
-      "date": "2026-12-07"
+      "net_volume": -1080100,
+      "net_value_vnd": -21367990000.0,
+      "room_left": 2287441840,
+      "foreign_ratio": 21.91,
+      "date": "2026-12-08"
     },
     "SSI": {
       "symbol": "SSI",
-      "net_volume": -507600,
-      "net_value_vnd": -9485875000.0,
-      "room_left": 2120522188,
-      "foreign_ratio": 29.39,
-      "date": "2026-12-07"
+      "net_volume": -2824300,
+      "net_value_vnd": -51907795000.0,
+      "room_left": 2121335372,
+      "foreign_ratio": 29.37,
+      "date": "2026-12-08"
     },
     "VND": {
       "symbol": "VND",
-      "net_volume": -80700,
-      "net_value_vnd": -1079440000.0,
-      "room_left": 1409172846,
-      "foreign_ratio": 7.43,
-      "date": "2026-12-07"
+      "net_volume": -1071700,
+      "net_value_vnd": -14430110000.0,
+      "room_left": 1409617146,
+      "foreign_ratio": 7.4,
+      "date": "2026-12-08"
     },
     "GAS": {
       "symbol": "GAS",
-      "net_volume": 21300,
-      "net_value_vnd": 1542870000.0,
-      "room_left": 1130293488,
-      "foreign_ratio": 2.16,
-      "date": "2026-12-07"
+      "net_volume": 387400,
+      "net_value_vnd": 28065600000.0,
+      "room_left": 1130472751,
+      "foreign_ratio": 2.15,
+      "date": "2026-12-08"
     },
     "POW": {
       "symbol": "POW",
-      "net_volume": -302100,
-      "net_value_vnd": -3914370000.0,
+      "net_volume": -368100,
+      "net_value_vnd": -4753230000.0,
       "room_left": 1360968307,
       "foreign_ratio": 5.64,
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     "GVR": {
       "symbol": "GVR",
       "net_volume": 0,
       "net_value_vnd": 0.0,
-      "room_left": -21359096,
+      "room_left": -21358796,
       "foreign_ratio": 0.53,
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     "REE": {
       "symbol": "REE",
-      "net_volume": -2600,
-      "net_value_vnd": -114530000.0,
-      "room_left": 0,
+      "net_volume": 0,
+      "net_value_vnd": -50000.0,
+      "room_left": 110,
       "foreign_ratio": 49.0,
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     }
   }
 }
